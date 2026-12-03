@@ -216,8 +216,7 @@ footer span:first-child { color: #ae3f7c; font-weight: 700; }
   .facility-links { gap: 11px; margin-bottom: 21px; }
   .facility-link { min-height: 130px; flex-direction: column; justify-content: center; gap: 6px; padding: 12px 4px; text-align: center; border-radius: 12px; }
   .facility-link svg { width: 39px; height: 44px; padding: 0 0 6px; border-right: 0; border-bottom: 1px dashed var(--theme-border); }
-  .facility-link > span:first-of-type { width: 100%; }
-  .facility-link small { min-height: 25px; margin: 0 5px 3px; font-size: 8px; line-height: 1.4; overflow-wrap: anywhere; }
+  .facility-link small { min-height: 25px; margin: 0 1px 3px; font-size: 8px; line-height: 1.4; overflow-wrap: anywhere; }
   .facility-link b { font-size: 11px; letter-spacing: -.04em; }
   .facility-link::before, .facility-link::after { width: 11px; height: 11px; }
   .facility-link::before { left: -7px; }
